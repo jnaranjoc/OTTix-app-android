@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="account_title">Tu cuenta</string>
+    <string name="account_section_profile">Datos de la sesión</string>
+    <string name="account_label_name">Nombre</string>
+    <string name="account_label_email">Correo</string>
+    <string name="account_label_role">Rol</string>
+    <string name="account_label_status">Estado</string>
+    <string name="account_label_tenant">Tenant</string>
+    <string name="account_label_devices">Dispositivos</string>
+    <string name="account_label_user_id">ID de usuario</string>
+    <string name="account_label_created">Alta</string>
+    <string name="account_logout">Cerrar sesión</string>
+</resources>

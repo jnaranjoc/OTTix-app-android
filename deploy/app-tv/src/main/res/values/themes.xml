@@ -1,0 +1,20 @@
+<resources>
+
+    <!-- Tema normal de la app (Compose, navegación, etc.). -->
+    <style name="Theme.OTTixAndroid" parent="Theme.AppCompat.DayNight.NoActionBar">
+        <item name="android:windowBackground">@drawable/tv_launch_background</item>
+    </style>
+
+    <!--
+      Primera superficie visible (API 12+ y compat): debe parent Theme.SplashScreen
+      y postSplashScreenTheme; si no, el SO ignora muchos attrs en AppCompat y se ve el splash por defecto.
+    -->
+    <style name="Theme.OTTixAndroid.Starting" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/tv_splash_screen_background</item>
+        <!-- Evita el recorte circular del launcher icon antes del login en Fire TV. -->
+        <item name="windowSplashScreenAnimatedIcon">@drawable/tv_splash_no_icon</item>
+        <item name="windowSplashScreenIconBackgroundColor">@android:color/transparent</item>
+        <item name="windowSplashScreenAnimationDuration">200</item>
+        <item name="postSplashScreenTheme">@style/Theme.OTTixAndroid</item>
+    </style>
+</resources>

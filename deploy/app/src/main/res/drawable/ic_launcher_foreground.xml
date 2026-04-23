@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Rellena la capa 108dp del icono adaptativo (el PNG trae bandas negras; con center quedaban a la vista). -->
+<bitmap xmlns:android="http://schemas.android.com/apk/res/android"
+    android:gravity="fill"
+    android:src="@drawable/ic_launcher_squircle_art" />

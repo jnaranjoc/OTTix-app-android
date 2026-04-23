@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Fondo del adaptive icon (APK genérico OTTix). Veloox lo sobrescribe en src/veloox/res/values/ -->
+    <color name="ic_launcher_background">#0F172A</color>
+    <!-- Color sólido para SplashScreen API (windowSplashScreenBackground requiere color). -->
+    <color name="tv_splash_screen_background">#0B0B0F</color>
+</resources>

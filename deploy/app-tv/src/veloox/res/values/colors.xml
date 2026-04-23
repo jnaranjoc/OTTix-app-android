@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+      Veloox: el adaptive icon usa @drawable/ic_veloox_launcher_background (degradado).
+      Este color solo sirve de fallback si algún recurso sigue referenciando el sólido.
+    -->
+    <color name="ic_launcher_background">#2EB32E</color>
+</resources>

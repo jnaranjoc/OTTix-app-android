@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="live_guide_video_title">Guía Video</string>
+    <string name="live_guide_video_unavailable">Programación no disponible para este canal.</string>
+    <string name="guide_empty">No hay programación disponible para esta fecha.</string>
+    <string name="guide_prev_day">Día anterior</string>
+    <string name="guide_next_day">Día siguiente</string>
+    <string name="guide_channel_column_title">Canales</string>
+    <string name="guide_detail_title">Detalle del programa</string>
+    <string name="guide_select_programme">Selecciona un bloque para ver el detalle.</string>
+    <string name="guide_channel_label">Canal: %1$s</string>
+    <string name="guide_screen_title">Guía Video</string>
+    <string name="guide_channel_list_title">Canales</string>
+    <string name="guide_hero_image_cd">Imagen del programa o canal</string>
+    <string name="guide_now_badge">AHORA</string>
+    <string name="guide_no_channel">Sin canal</string>
+    <string name="guide_no_current_programme">Sin programación actual</string>
+    <string name="guide_hero_channel_line">%1$s · %2$s</string>
+    <string name="guide_next_programme">Siguiente: %1$s</string>
+    <string name="guide_watch_channel">Ver canal</string>
+    <string name="guide_row_no_programme">Sin programación actual</string>
+    <string name="player_enter_fullscreen_cd">Pantalla completa</string>
+    <string name="player_exit_fullscreen_cd">Salir de pantalla completa</string>
+    <string name="player_close_and_return_cd">Cerrar y volver</string>
+    <string name="live_no_signal">Sin señal</string>
+    <string name="live_syncing">Sincronizando señal…</string>
+    <string name="back_content_description">Volver</string>
+    <string name="guide_fullscreen_invalid_stream">No hay señal para este canal.</string>
+    <string name="live_category_all">Todos</string>
+    <string name="live_search_channels">Buscar canales…</string>
+    <string name="live_category_empty">No hay canales en esta categoría. Prueba con otra o con «Todos».</string>
+    <string name="live_screen_title">Video en vivo</string>
+    <string name="live_play_focused_channel">Ver canal</string>
+    <string name="guide_list_hint">Primer toque selecciona y sincroniza el header. Segundo toque en el mismo canal abre el reproductor.</string>
+</resources>

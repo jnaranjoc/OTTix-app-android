@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="brand_app_name">VelooxPlus</string>
+    <string name="tab_home">Inicio</string>
+    <string name="tab_live_video">Video en vivo</string>
+    <string name="tab_video_guide">Guía Video</string>
+    <string name="tab_favorites">Favoritos</string>
+    <string name="tab_account">Cuenta</string>
+    <string name="channel_favorite_toggle_cd">Marcar o quitar favorito</string>
+</resources>

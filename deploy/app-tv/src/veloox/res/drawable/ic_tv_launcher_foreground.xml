@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Foreground específico para Fire TV (safe area):
+  símbolo verde + cruz blanca, fondo transparente y composición centrada.
+  Diseñado para evitar recortes y efecto "tile dentro del tile".
+-->
+<bitmap xmlns:android="http://schemas.android.com/apk/res/android"
+    android:antialias="true"
+    android:filter="true"
+    android:gravity="center"
+    android:src="@drawable/ic_tv_launcher_foreground_firetv_safe" />

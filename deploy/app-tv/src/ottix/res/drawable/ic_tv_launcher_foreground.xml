@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Adaptive foreground Ottix: @drawable/ic_tv_launcher_foreground_art (flavor drawable-nodpi).
+  Sustituye el bitmap de main (solo glifo) para que el tile TV muestre glifo + marca de prueba ("uux").
+-->
+<bitmap xmlns:android="http://schemas.android.com/apk/res/android"
+    android:antialias="true"
+    android:filter="true"
+    android:gravity="center"
+    android:src="@drawable/ic_tv_launcher_foreground_art" />

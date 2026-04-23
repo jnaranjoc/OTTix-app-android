@@ -1,0 +1,34 @@
+# Gradle / Android
+.gradle/
+**/build/
+.cxx/
+.externalNativeBuild/
+
+# Entorno local (SDK, rutas)
+local.properties
+
+# Firmas y secretos
+*.jks
+*.keystore
+*.pem
+
+# IDE
+.idea/
+*.iml
+
+# Kotlin daemon / caches
+.kotlin/
+
+# Logs y volcados JVM en carpetas del proyecto
+*.log
+
+# SO
+.DS_Store
+Thumbs.db
+
+# APKs (artefactos; subirlos a GitHub Releases si hace falta)
+aapk/
+*.apk
+
+# Volcados UI locales (tv-only)
+deploy/tv-only/ui_*.xml
